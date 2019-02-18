@@ -1,0 +1,1 @@
+Federali is a collection of software that builds your own content cloud - so no one can tell you what to do.
